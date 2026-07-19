@@ -65,7 +65,9 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-
+	__disable_irq();
+	SCB ->VTOR = 0x08004000;
+	__enable_irq();
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/

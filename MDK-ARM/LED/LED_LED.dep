@@ -1,7 +1,7 @@
 Dependencies for Project 'LED', Target 'LED': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
 F (startup_stm32f103xb.s)(0x6A5CCD27)(--cpu Cortex-M3 -g --apcs=interwork -I.\RTE\_LED-ID:\Keil\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-ID:\Keil\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 543" --pd "STM32F10X_MD SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f103xb.lst --xref -o led\startup_stm32f103xb.o --depend led\startup_stm32f103xb.d)
-F (../Core/Src/main.c)(0x6A5CCE5A)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_LED-ID:\Keil\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-ID:\Keil\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o led\main.o --omf_browse led\main.crf --depend led\main.d)
+F (../Core/Src/main.c)(0x6A5CD057)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_LED-ID:\Keil\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-ID:\Keil\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o led\main.o --omf_browse led\main.crf --depend led\main.d)
 I (../Core/Inc/main.h)(0x6A5CCD26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69A8211B)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5CCD26)
