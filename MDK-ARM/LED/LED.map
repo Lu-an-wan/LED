@@ -794,9 +794,9 @@ Memory Map of the image
 
   Image Entry point : 0x080040ed
 
-  Load Region LR_IROM1 (Base: 0x08004000, Size: 0x00000c2c, Max: 0x0001f000, ABSOLUTE)
+  Load Region LR_IROM1 (Base: 0x08004000, Size: 0x00000c2c, Max: 0x00015000, ABSOLUTE)
 
-    Execution Region ER_IROM1 (Exec base: 0x08004000, Load base: 0x08004000, Size: 0x00000c1c, Max: 0x0001f000, ABSOLUTE)
+    Execution Region ER_IROM1 (Exec base: 0x08004000, Load base: 0x08004000, Size: 0x00000c1c, Max: 0x00015000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
